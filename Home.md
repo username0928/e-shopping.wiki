@@ -14,6 +14,7 @@ This is our agile project , our group is (no.4)
 
 
 ## Resource list
+![Resource need](https://i.loli.net/2021/09/28/dkjRx72MiKvpFVD.png)
 
 
 |     Deliverables     |Resource name    |Amount of resources                |Cost|
